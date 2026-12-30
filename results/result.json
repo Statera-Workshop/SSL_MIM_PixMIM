@@ -1,0 +1,17 @@
+{
+ "name": "sslb_pixmim",
+ "group": "SSL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "linear-probe top-1 (36 classes)",
+ "value": 0.8827,
+ "chance": 0.5374,
+ "first10_loss": 0.79225,
+ "last10_loss": 0.25958,
+ "gpu_h": 0.012,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-30 13:28",
+ "notes": "PixMIM (Liu et al. 2023): MAE (75 % masked, 2-block decoder) with low-frequency targets (Gaussian-blurred pixels, sigma 1) and a simple resize crop (scale 0.8-1.0) instead of RandomResizedCrop; pre-training 4000 steps x 128 crops; probe on 26716 / 6699 crops; seed 777"
+}
